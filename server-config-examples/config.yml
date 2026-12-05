@@ -1,0 +1,33 @@
+xp-levels: 5
+restore-fraction: 1.0
+kit-namespace: bms_repair
+mineral-namespace: bms_minerals
+crate-namespaces:
+- bms_metals
+- bms_dark_loyal
+- bms_dragon_mecha_overlord
+- bms_cursed_archivist
+- bms_imperial_drakegoat
+- bms_eagle_ascendant
+- bms_dark_crusader
+- bms_yinyang
+- bms_soul_skull
+class-weapons:
+  BMS_AC_ASSASSIN_awakened_assassin_duskblade: assassin
+  BMS_AC_WARRIOR_awakened_warrior_brutesword: warrior
+  BMS_AC_ARCHER_awakened_archer_galebow: archer
+  BMS_AC_CLERIC_awakened_cleric_faithcrusher: cleric
+  BMS_AC_MARTIAL_ARTIST_awakened_martial_artist_tigerfist: martial_artist
+  BMS_AC_NECROMANCER_awakened_necromancer_necrostaff: necromancer
+kit-names:
+  mineral_armor: Mineral Armor Restoration Kit
+  mineral_tools: Mineral Tool Restoration Kit
+  crate_armor: Relic Armor Restoration Kit
+  crate_tools: Relic Weapon Restoration Kit
+  assassin: Duskblade Restoration Sigil
+  warrior: Brutesword Restoration Sigil
+  archer: Galebow Restoration Sigil
+  cleric: Faithcrusher Restoration Sigil
+  martial_artist: Tigerfist Restoration Sigil
+  necromancer: Necrostaff Restoration Sigil
+  artisan: Artisan Restoration Kit

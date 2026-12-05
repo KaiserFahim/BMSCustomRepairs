@@ -1,0 +1,14 @@
+api-version: '26.2'
+commands:
+  bmsrepairadmin:
+    permission: bms.repairs.admin
+depend:
+- ItemsAdder
+- MythicMobs
+- CustomAnvil
+main: bms.repairs.BMSCustomRepairs
+name: BMSCustomRepairs
+permissions:
+  bms.repairs.admin:
+    default: op
+version: 1.0.2

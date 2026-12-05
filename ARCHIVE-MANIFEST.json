@@ -1,0 +1,23 @@
+{
+  "name": "BMSCustomRepairs",
+  "repo": "BMSCustomRepairs",
+  "version": "1.0.2",
+  "live": true,
+  "artifact": "artifacts/BMSCustomRepairs-1.0.0.jar",
+  "sha256": "a44e4a9861cefb8e3a712451177b964369b77ec41d081fe9110e1daa35b48aef",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/repairs/BMSCustomRepairs",
+      "source": "G:\\CodexWork\\custom-repairs-20261127\\BMSCustomRepairs.java",
+      "sha256": "d13022ac322b6e52d06a0c9a9a7bed3a1e373b0cca91c7658b19a729b3b38ebe",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\custom-repairs-20261127\\BMSCustomRepairs-ready.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
